@@ -28,7 +28,7 @@
 
 The methodology defined by the standard is summarised by the following nine box model:
 
-XXXX.png
+![data_ops_classification](https://github.com/user-attachments/assets/ecd11353-7c4a-407b-8007-e41671f25ccd)
 
 This model is divided into three **vertical ‘processes’** and three **horizontal ‘roles’**.
 The three key processes are as follows:
