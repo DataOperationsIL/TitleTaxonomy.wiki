@@ -22,6 +22,7 @@ We're finalizing the content and working on making it accessible to everyone in 
 👉 Join Us! 
 Sign up to stay updated on the project, contribute data, or get involved:
 
+
 ⚡Design review
 
 ⚡Framework implementation
