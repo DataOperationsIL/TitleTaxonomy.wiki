@@ -63,7 +63,3 @@ The goal of this taxonomy project is to provide access to a structured, centrali
 ### Structure
 
 ![Screenshot 2025-03-03 160219](https://github.com/user-attachments/assets/139fb48e-38eb-4ca7-9721-d6f7da72fb5a)
-
-### Job Descriptions Sample and Analysis
-
-The taxonomy’s efficiency and coverage should be controlled by developing a sample of relevant job descriptions.
