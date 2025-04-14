@@ -20,7 +20,7 @@ We're finalizing the content and working on making it accessible to everyone in 
 
 <aside>
 👉 Join Us! 
-[Sign up](https://docs.google.com/forms/d/e/1FAIpQLSc_o-MTueycvE6uTIxs2lOWc0bjq27RYhhz08ZfR-I3446YVQ/viewform?fbclid=IwY2xjawIJiIhleHRuA2FlbQIxMAABHQ9AmDTnytSNRTgzlRRmJbr94fYGM_V8WiZ1OYC5ddJCWBKyfz0ngq7TRw_aem_cItEUc7G58IoD9v1qwHwOA)]  to stay updated on the project, contribute data, or get involved:
+Sign up to stay updated on the project, contribute data, or get involved:
 
 ⚡Design review
 
@@ -33,5 +33,3 @@ We're finalizing the content and working on making it accessible to everyone in 
 </aside>
 
 Version one is only the beginning! We want this project to be a living, breathing resource that grows with our field. Join us to create a useful public resource that will help everyone in our community navigate career paths, find opportunities, and build stronger teams.
-
-[](https://www.linkedin.com/feed/update/urn:li:activity:7290673480457461761?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABzKH8BE82kJ9_ZtFhISNEUOAapLM-__E8)
