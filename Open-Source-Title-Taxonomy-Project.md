@@ -18,7 +18,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 
 # v1 Release
 
-[[Title Taxonomy v1 Release Notes](https://www.notion.so/Title-Taxonomy-v1-Release-Notes-1c17459b3e238030bfbff2b28c446e41?pvs=21)]
+[[Title Taxonomy v1 Release Notes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)]
 
 - [[V1 taxonomy schema](https://www.notion.so/V1-taxonomy-schema-1cb7459b3e238068aa73facace079bee?pvs=21)]
 - [[V1 classification schemes](https://www.notion.so/V1-classification-schemes-1c37459b3e2380bdad1ded616f5d3a8b?pvs=21)]
