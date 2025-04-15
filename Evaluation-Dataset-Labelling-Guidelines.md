@@ -1,7 +1,7 @@
 # Dataset details
 
-- Randomly collected over a year period (between 02.2024 and 03.2025) from Data Quality and Data Operations related job listings posted online in Israel (or Israel remote).
-- Labelled with taxonomy canonical titles when applicable
+- Job listings randomly collected over a year period (between 02.2024 and 03.2025) from Data Quality and Data Operations, posted online in Israel (or Israel remote).
+- Labels: taxonomy canonical titles, where applicable
 
 # Link to dataset
 
