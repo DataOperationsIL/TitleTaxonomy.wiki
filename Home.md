@@ -31,7 +31,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 
 [[Design: Data Operations IL title taxonomy](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Design:-Data-Operations-IL-title-taxonomy)]
 
-[[Data Operations Jobs Dataset Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Data-Operations-Jobs-Dataset-Labelling-Guidelines)]
+[[Data Operations Jobs Dataset Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines)]
 
 [[Worksheets (authorized access only)](https://docs.google.com/spreadsheets/d/1ygC6H9R84TrfDkhq6RIsfQQGTTsBxyvER9AdTiBNrmQ/edit?gid=850755164#gid=850755164)]
 
