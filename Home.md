@@ -21,7 +21,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 [[Title Taxonomy v1 Release Notes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)]
 
 - [[V1 taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
-- [[V1 classification schemes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
+- [[V1 job function classification schemes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
 - [[V1 quality evaluation](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-quality-evaluation)]
 - [[V1 data integrity validation checklist](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-data-integrity-validation-checklist)]
 
@@ -31,7 +31,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 
 [[Design: Data Operations IL title taxonomy](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Design:-Data-Operations-IL-title-taxonomy)]
 
-[[Data Operations Jobs Dataset Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines)]
+[[Evaluation Dataset Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines)]
 
 [[Worksheets (authorized access only)](https://docs.google.com/spreadsheets/d/1ygC6H9R84TrfDkhq6RIsfQQGTTsBxyvER9AdTiBNrmQ/edit?gid=850755164#gid=850755164)]
 
