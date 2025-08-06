@@ -8,7 +8,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 
 - Title taxonomy:
     - Google Spreadsheet (read only): [[Data Operations Job Title Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)]
-    - Github: https://github.com/DataOperationsIL/TitleTaxonomy
+    - Github: https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1/data
 - Data Operations IL knowledge base: [[Knowledge Base](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0)]
 - Labelled dataset: [[Labelled Job Descriptions v1](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=1090038846#gid=1090038846)]
 
@@ -18,14 +18,13 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 
 # v1 Release
 
-[[Title Taxonomy v1 Release Notes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)]
+- [[Title Taxonomy v1 Release Notes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)]
+- [[V1 Schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
+- [[Classification schemas](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
+- [[V1 Quality evaluation](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-quality-evaluation)]
+- [[V1 Data integrity checks](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-data-integrity-validation-checklist)]
 
-- [[V1 taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
-- [[V1 job function classification schemes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
-- [[V1 quality evaluation](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-quality-evaluation)]
-- [[V1 data integrity validation checklist](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-data-integrity-validation-checklist)]
-
-# Documentation
+# Taxonomy building documentation
 
 [[Specifications: Data Operations IL title taxonomy](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Specifications:-Data-Operations-IL-title-taxonomy)]
 
