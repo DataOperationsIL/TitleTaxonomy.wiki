@@ -1,7 +1,7 @@
 # Directory overview
 - data/master.csv : the full denormalized taxonomy
-- data/dictionary.csv : a table including lists of unique values for taxonomy data validation
 - data/company.csv: a list of companies with a data operations department, and metadata
+- data/dictionary.csv : a table including lists of unique values for taxonomy data validation
 - gold/labelled-job-descriptions.csv : a labelled job descriptions sample for coverage evaluation
 - schema/taxonomy-schema.json : a JSON structure describing the taxonomy schema
 - manifest.json : version metadata
@@ -97,3 +97,12 @@
     - **Format**: boolean (non-nullable)
     - **Values**: [”yes”, “no”]
     - **Description**: Whether this company is currently in active use.
+## dictionary.csv
+- **alias**:
+    - **Format**: string
+    - **Description**: a list of all available unique aliases in the current version.
+- **canonical_title**:
+    - **Format**: string
+    - **Description**: a list of all available unique canonical job titles in the current version.
+- **parent_title**:[DEPRECATED]
+- **function**:[DEPRECATED]
