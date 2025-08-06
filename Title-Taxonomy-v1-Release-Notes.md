@@ -43,12 +43,12 @@
 
 # Schemes
 
-[[V1 taxonomy schema](https://www.notion.so/V1-taxonomy-schema-1cb7459b3e238068aa73facace079bee?pvs=21)]
+[[V1 taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
 
-[[V1 classification schemes](https://www.notion.so/V1-classification-schemes-1c37459b3e2380bdad1ded616f5d3a8b?pvs=21)]
+[[V1 classification schemes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
 
 # Testing
 
-[[V1 quality evaluation](https://www.notion.so/V1-quality-evaluation-1cb7459b3e2380d18c8ef1fe5e41651f?pvs=21)]
+[[V1 quality evaluation](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-quality-evaluation)]
 
-[[V1 data integrity validation checklist](https://www.notion.so/V1-data-integrity-validation-checklist-1c87459b3e23804f932be85508c70c99?pvs=21)]
+[[V1 data integrity checks](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-data-integrity-validation-checklist)]
