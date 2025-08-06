@@ -16,10 +16,10 @@
 
 # Data Access
 
-## Through git
+**1. Through git**
 
 - Github Project Space: https://github.com/DataOperationsIL/TitleTaxonomy
-- V1 Location: [xxxxx]
+- V1 Location: (https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1)
 - Files:
     - master.csv : the full denormalized taxonomy
     - taxonomy-schema.json : a JSON structure describing the taxonomy schema
@@ -28,18 +28,22 @@
     - labelled-job-descriptions.csv : a labelled job descriptions sample for coverage evaluation
     - readme.json : version metadata
 
-## Through Google Spreadsheet
+**2. Through Google Spreadsheet**
 
 [[Data Operations Job Titles Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)]
 
 # Suggested Usages
 
-1. Title search expansion: Filter on the parent title to help extend a title search for job or candidate hunting, by identifying similar child titles related to this parent.
+**1. Title search expansion**
+Filter on the parent title to help extend a title search for job or candidate hunting, by identifying similar child titles related to this parent.
 
-1. Jobs data retrieval and labeling: Retrieve and label online jobs with taxonomy titles.
+**2. Jobs data retrieval and labeling**
+Retrieve and label online jobs with taxonomy titles.
     1. Skill analysis on jobs and skill-based knowledge base creation
     2. Specialties analysis on jobs
-2. Data Operations IL Salary Survey: use classification schemes and parent-based title expansion to group survey participants into new buckets.
+
+**3. Data Operations IL Salary Survey**
+Use classification schemes and parent-based title expansion to group survey participants into new buckets.
 
 # Schemes
 
