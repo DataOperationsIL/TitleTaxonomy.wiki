@@ -1,18 +1,18 @@
 Welcome to the TitleTaxonomy wiki!
 
-This new Open Source Data Operations Job Title Taxonomy maps out the landscape of data operations roles in Israel, based on real positions meticulously collected by Data Operations IL community members over time.
+This new Open Source project maps out the landscape of data operations job titles in Israel, based on real positions collected by Data Operations IL community members over time.
 
 Whether you're leading annotation teams, buried in data quality metrics, or managing entire data operations, you are welcome to use, comment on, and help improve this practical mapping of our profession.
 
 # Data
 
-- Title taxonomy:
-    - Google Spreadsheet (read only): [[Data Operations Job Title Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)]
-    - Github: https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1/data
+- Taxonomy
+  - Google Spreadsheet (read only): [[Data Operations Job Title Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)]
+  - Github: https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1
 - Data Operations IL knowledge base: [[Knowledge Base](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0)]
-- Labelled dataset: [[Labelled Job Descriptions v1](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=1090038846#gid=1090038846)]
 
 # Getting started
+- The Job Title Taxonomy: directory structure and taxonomy schema
 - Tutorial: Browsing the taxonomy with Google Spreadsheet
 - Tutorial: Querying the taxonomy in GitHub [WIP]
 
