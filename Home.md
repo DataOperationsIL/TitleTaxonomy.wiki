@@ -1,6 +1,6 @@
 Welcome to our new **Open Source Data Operations Titles Taxonomy** wiki!
 
-This project maps out the landscape of Data Operations job titles **in Israel**, based on real positions collected by Data Operations IL community members over time.
+This project maps out the landscape of Data Operations Job Titles **in Israel**, based on real positions collected by Data Operations IL community members over time.
 
 Whether you're leading annotation teams, buried in data quality metrics, or managing entire data operations, feel free to use, comment on, and help improve this practical mapping of our profession.
 
@@ -12,7 +12,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 - Data Operations IL knowledge base: [[Knowledge Base](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0)]
 
 # Getting started
-- [The Job Title Taxonomy: Directory Structure and Taxonomy Schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema)
+- [Directory Structure and Taxonomy Schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema)
 - [Tutorial: Browsing the taxonomy with Google Spreadsheet](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-the-taxonomy-with-Google-Spreadsheet)
 - Tutorial: Querying the taxonomy in GitHub [WIP]
 - [v1 Release Notes and Links](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)
