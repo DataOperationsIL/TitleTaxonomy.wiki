@@ -1,19 +1,20 @@
-# Dataset
+# v1 Dataset
 
-- Collection method: Job listings randomly collected over a year period (between 02.2024 and 03.2025) from Data Quality and Data Operations, posted online in Israel (or Israel remote).
+- [Labelled Job Descriptions v1](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=1090038846#gid=1090038846)
+- Fields:
+  - **true labels**: one or more job title labels (pipe-separated “|”) for the job description and raw title. True labels can be taxonomy titles, but not necessarily.
+  - **exact or partial canonical title match**: one or more canonical title labels from the taxonomy (pipe-separated “|”) , for the job description and raw title.
+  - **raw job titl**e: the job title as it appears in the original listing.
+  - **company**: the company that posted the original listing.
+  - **job description**: the job description as it appears in the original listing.
+  - **link**: the URL where this listing was found.
+  - **notes**: for internal purposes.
+  - **missing canonical title:** canonical title not in the taxonomy (for internal purpose)
+  - **missing alternative alias:** alias not in the taxonomy (for internal purpose)
 - Labels: v1 taxonomy canonical titles, where applicable
-- Dataset:
-  - [Labelled Job Descriptions v1](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=1090038846#gid=1090038846)
-  - Fields desctiption:
-    - **true labels**: one or more job title labels (pipe-separated “|”) for the job description and raw title. True labels can be taxonomy titles, but not necessarily.
-    - **exact or partial canonical title match**: one or more canonical title labels from the taxonomy (pipe-separated “|”) , for the job description and raw title.
-    - **raw job titl**e: the job title as it appears in the original listing.
-    - **company**: the company that posted the original listing.
-    - **job description**: the job description as it appears in the original listing.
-    - **link**: the URL where this listing was found.
-    - **notes**: for internal purposes.
-    - **missing canonical title:** canonical title not in the taxonomy (for internal purpose)
-    - **missing alternative alias:** alias not in the taxonomy (for internal purpose)
+- Size: 28 listings in total (1/28 is not valid)
+- Method: Random collection over a year period (bet. 02.2024 & 03.2025)
+- Source: Data Quality and Data Operations online job listings in Israel (or Israel remote)
 
 # Guidelines
 
