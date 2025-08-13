@@ -1,5 +1,7 @@
-# Taxonomy visualization through Google spreadsheet
-Click on the [Job Title Taxonomy Versioned spreadsheet](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=448511163#gid=448511163) link, then go to the read-only `master v1` tab.
+# Access
+
+To visualize the taxonomy through Google spreadsheet: click on the [Job Title Taxonomy Versioned spreadsheet](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=448511163#gid=448511163) link, then go to the read-only `master v1` tab.
+
 # What is a Canonical Title?
 `canonical_title` is the taxonomy's main entity. It includes the formal (canonical) representations of job titles in the taxonomy.
 1. On the spreadsheet, apply a filter on `canonical_title` > `Filter by condition` >   `Text contains 'eval'`
