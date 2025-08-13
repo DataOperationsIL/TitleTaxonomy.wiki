@@ -12,7 +12,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 - Data Operations IL knowledge base: [[Knowledge Base](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0)]
 
 # Getting started
-- [The Job Title Taxonomy: directory structure and taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-taxonomy-directory-structure-and-taxonomy-schema)
+- [The Job Title Taxonomy: Directory Structure and Taxonomy Schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-taxonomy-directory-structure-and-taxonomy-schema)
 - Tutorial: Browsing the taxonomy with Google Spreadsheet
 - Tutorial: Querying the taxonomy in GitHub [WIP]
 - [v1 Release Notes and Links](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)
