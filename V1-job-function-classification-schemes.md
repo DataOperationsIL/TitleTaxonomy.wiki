@@ -53,7 +53,7 @@ For many organisations, these levels are probably too simplistic, however, they 
 
 ## Label definitions
 
-- **Data Manager**:
+### **Data Manager**:
     - Level: Strategic
     - Definition:
         - The **data manager** performs the role that directs a guideline for master data quality management in compliance with objectives of an organization, manages factors that impact data quality at an organization level, and establishes the plans for performing data quality activities in the organization.
@@ -64,7 +64,7 @@ For many organisations, these levels are probably too simplistic, however, they 
         - Data quality planning.
         - Data stewardship and flow management.
     - Job titles examples: Catalog Operation Manager, Content Team Lead, Head of Linguistics
-- **Data Administrator**:
+### **Data Administrator**:
     - Level: Tactical
     - Definition:
         - The **data administrator** controls and coordinates over data technicians by defining criteria required to maintain the quality of master data, and prevents a recurrence of the same data errors by analyzing the causes of errors or designing data schema.
@@ -74,7 +74,7 @@ For many organisations, these levels are probably too simplistic, however, they 
         - Data quality criteria setup.
         - Data errors cause analysis.
     - Job titles examples: Knowledge Engineer, Language Data Analyst, Taxonomist
-- **Data Technician**:
+### **Data Technician**:
     - Level: Operational
     - Definition:
         - The **data technician** creates, reads, modifies, and deletes data as per guidelines of data quality management set by the **data administrator**, and measures data quality and corrects erroneous data as a result of the measurement.
