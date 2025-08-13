@@ -1,4 +1,4 @@
-*** See also the taxonomy-schema.json file in [[github](https://github.com/DataOperationsIL/TitleTaxonomy)] ***
+*** See the [JSON-based schema structure](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/schema/taxonomy-schema.json) ***
 
 ## Master CSV Fields
 
