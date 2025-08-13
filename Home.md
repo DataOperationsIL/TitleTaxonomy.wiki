@@ -1,4 +1,4 @@
-Welcome to the new **Open Source Data Operations Titles Taxonomy** wiki!
+Welcome to our new **Open Source Data Operations Titles Taxonomy** wiki!
 
 This project maps out the landscape of Data Operations job titles **in Israel**, based on real positions collected by Data Operations IL community members over time.
 
@@ -12,7 +12,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 - Data Operations IL knowledge base: [[Knowledge Base](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0)]
 
 # Getting started
-- [The Job Title Taxonomy: directory structure and taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/The-Job-Title-Taxonomy:-directory-structure-and-taxonomy-schema)
+- [The Job Title Taxonomy: directory structure and taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-taxonomy-directory-structure-and-taxonomy-schema)
 - Tutorial: Browsing the taxonomy with Google Spreadsheet
 - Tutorial: Querying the taxonomy in GitHub [WIP]
 - [v1 Release Notes and Links](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)
@@ -28,10 +28,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 - [Taxonomy Project Newsletter 250327](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Taxonomy-Project-Newsletter-250327)
 
 # Contact
-
-Project participation and interest form: 
-
-[[Data Operations IL Taxonomy - Collaboration & Updates](https://docs.google.com/forms/d/e/1FAIpQLSc_o-MTueycvE6uTIxs2lOWc0bjq27RYhhz08ZfR-I3446YVQ/viewform)]
+[Project participation and interest form](https://docs.google.com/forms/d/e/1FAIpQLSc_o-MTueycvE6uTIxs2lOWc0bjq27RYhhz08ZfR-I3446YVQ/viewform)
 
 Thanks to our V1 volunteers: Nimrod Glazer, Noemie Guthmann, Gila Halperin, Danielle Menuhin, Netanel Rosenstein, Gal Voldman, Shira Wigderson.
 
