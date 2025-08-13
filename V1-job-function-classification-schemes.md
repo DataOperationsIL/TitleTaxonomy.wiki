@@ -1,20 +1,12 @@
 # I. Job Function
 
-## Source
-
-- Data Operations IL community
-
 ## Labels
 
 - **Data Operations Management**
 - **Data Labelling**
 
+Source: Data Operations IL community
 # II. Job Function ISO-8K-150
-
-## Source
-
-- ISO Framework for Data quality management - ISO 8000-150:2022  https://www.iso.org/obp/ui/#iso:std:iso:8000:-150:ed-1:v1:en
-- Scheme description https://www.dpadvantage.co.uk/wp-content/uploads/2018/03/DPA-White-Paper-ISO-8000-Part-150-1-1.pdf
 
 ## Labels
 
@@ -22,7 +14,10 @@
 - **Data Administrator**
 - **Data Technician**
 
-(see Label Definitions further below)
+## Source
+
+- ISO Framework for Data quality management - ISO 8000-150:2022  https://www.iso.org/obp/ui/#iso:std:iso:8000:-150:ed-1:v1:en
+- Scheme description https://www.dpadvantage.co.uk/wp-content/uploads/2018/03/DPA-White-Paper-ISO-8000-Part-150-1-1.pdf
 
 ## Description
 
