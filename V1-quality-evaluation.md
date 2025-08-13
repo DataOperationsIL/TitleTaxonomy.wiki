@@ -9,23 +9,12 @@
 - **Listings’ titles as advertised by employers are mostly relevant**, but there is still some progress to be made in this domain:
     - 66% exact or partial raw title match overlapped with true taxonomy-based labels.
 
-<aside>
-💡
+> 💡 The evaluation set is very small  (27 listings, with labels covering only 22% of total canonical titles) and insights should be further reseached on wider datasets.
 
-The evaluation set is very small  (27 listings, with labels covering only 22% of total canonical titles) and insights should be further reseached on wider datasets.
-
-</aside>
-
-# Dataset details
-
-- 28 listings in total (1/28 is not valid)
-- Random collection over a year period (bet. 02.2024 & 03.2025)
-- Source: Data Quality and Data Operations online job listings in Israel (or Israel remote)
-- Labels: taxonomy canonical titles, when applicable
-- Labeling methodology: labelled by 1 annotator based on [guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines#guidelines), then sent to Gemini for critique and revised accordingly
+For details on the v1 Dataset, see [v1 Dataset](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-&-Labelling-Guidelines#v1-dataset)
 
 # Evaluation summary
-
+- Labeling methodology: labelled by 1 annotator based on [guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines#guidelines), then sent to Gemini for critique and revised accordingly
 - Taxonomy coverage on dataset:
     - 25 listings labeled *only* with taxonomy titles / 27 listings in total = ~92%
     - Total missing taxonomy entries:
