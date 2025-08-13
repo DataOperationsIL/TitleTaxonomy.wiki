@@ -1,8 +1,8 @@
-Welcome to the TitleTaxonomy wiki!
+Welcome to the new **Open Source Data Operations Titles Taxonomy** wiki!
 
-This new Open Source project maps out the landscape of data operations job titles in Israel, based on real positions collected by Data Operations IL community members over time.
+This project maps out the landscape of Data Operations job titles **in Israel**, based on real positions collected by Data Operations IL community members over time.
 
-Whether you're leading annotation teams, buried in data quality metrics, or managing entire data operations, you are welcome to use, comment on, and help improve this practical mapping of our profession.
+Whether you're leading annotation teams, buried in data quality metrics, or managing entire data operations, feel free to use, comment on, and help improve this practical mapping of our profession.
 
 # Data
 
