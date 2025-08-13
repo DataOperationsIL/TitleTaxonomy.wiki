@@ -10,9 +10,9 @@ Source: Data Operations IL community
 
 ## Labels
 
-- **Data Manager**
-- **Data Administrator**
-- **Data Technician**
+- [**Data Manager**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#data-manager)
+- [**Data Administrator**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#data-administrator)
+- [**Data Technician**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#data-technician)
 
 ## Source
 
