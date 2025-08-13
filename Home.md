@@ -20,7 +20,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 # Additional documentation
 - [Taxonomy Requirements & Specifications](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Specifications:-Data-Operations-IL-title-taxonomy)
 - [Taxonomy Design](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Design:-Data-Operations-IL-title-taxonomy)
-- [Evaluation Dataset Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines)
+- [Evaluation Dataset & Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-&-Labelling-Guidelines)
 - [Worksheets (authorized access only)](https://docs.google.com/spreadsheets/d/1ygC6H9R84TrfDkhq6RIsfQQGTTsBxyvER9AdTiBNrmQ/edit?gid=850755164#gid=850755164)
 
 # Newsletter
