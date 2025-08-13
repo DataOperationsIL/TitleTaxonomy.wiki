@@ -72,8 +72,8 @@
 
 ## Master Classification schemes
 
-- **function**
-- **function-ISO-8K-150**
+- [**function**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#i-job-function)
+- [**function-ISO-8K-150**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#ii-job-function-iso-8k-150)
 
 ## Company CSV Fields
 
