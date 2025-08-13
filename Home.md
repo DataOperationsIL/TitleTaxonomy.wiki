@@ -7,7 +7,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 # Data
 
 - Taxonomy
-  - Google Spreadsheet (read only): [[Data Operations Job Title Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)]
+  - Google Spreadsheet (for vizualization; read only) [Data Operations Job Title Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)
   - Github: https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1
 - Data Operations IL knowledge base: [[Knowledge Base](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0)]
 
