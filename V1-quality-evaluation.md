@@ -22,9 +22,9 @@ The evaluation set is very small  (27 listings, with labels covering only 22% of
 - Random collection over a year period (bet. 02.2024 & 03.2025)
 - Source: Data Quality and Data Operations online job listings in Israel (or Israel remote)
 - Labels: taxonomy canonical titles, when applicable
-- Labeling methodology: labelled by 1 annotator based on [[guidelines](https://www.notion.so/Data-Operations-Jobs-Dataset-Labelling-Guidelines-1c57459b3e2380e095abfb111a571691?pvs=21)](https://www.notion.so/Data-Operations-Jobs-Dataset-Labelling-Guidelines-1c57459b3e2380e095abfb111a571691?pvs=21), then sent to Gemini for critique and revised accordingly
+- Labeling methodology: labelled by 1 annotator based on [guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines#guidelines), then sent to Gemini for critique and revised accordingly
 
-# Full Statistics
+# Evaluation summary
 
 - Taxonomy coverage on dataset:
     - 25 listings labeled *only* with taxonomy titles / 27 listings in total = ~92%
