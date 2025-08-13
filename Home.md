@@ -15,30 +15,17 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 - [The Job Title Taxonomy: directory structure and taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/The-Job-Title-Taxonomy:-directory-structure-and-taxonomy-schema)
 - Tutorial: Browsing the taxonomy with Google Spreadsheet
 - Tutorial: Querying the taxonomy in GitHub [WIP]
+- [v1 Release Notes and Links](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)
 
-# v1 Release
-
-- [[Title Taxonomy v1 Release Notes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)]
-- [[V1 Schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
-- [[Classification schemas](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
-- [[V1 Quality evaluation](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-quality-evaluation)]
-- [[V1 Data integrity checks](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-data-integrity-validation-checklist)]
-
-# Taxonomy building documentation
-
-[[Specifications: Data Operations IL title taxonomy](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Specifications:-Data-Operations-IL-title-taxonomy)]
-
-[[Design: Data Operations IL title taxonomy](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Design:-Data-Operations-IL-title-taxonomy)]
-
-[[Evaluation Dataset Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines)]
-
-[[Worksheets (authorized access only)](https://docs.google.com/spreadsheets/d/1ygC6H9R84TrfDkhq6RIsfQQGTTsBxyvER9AdTiBNrmQ/edit?gid=850755164#gid=850755164)]
+# Additional documentation
+- [Taxonomy Requirements & Specifications](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Specifications:-Data-Operations-IL-title-taxonomy)
+- [Taxonomy Design](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Design:-Data-Operations-IL-title-taxonomy)
+- [Evaluation Dataset Labelling Guidelines](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Evaluation-Dataset-Labelling-Guidelines)
+- [Worksheets (authorized access only)](https://docs.google.com/spreadsheets/d/1ygC6H9R84TrfDkhq6RIsfQQGTTsBxyvER9AdTiBNrmQ/edit?gid=850755164#gid=850755164)
 
 # Newsletter
-
-[[Taxonomy Project Newsletter 250131](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Taxonomy-Project-Newsletter-250131)]
-
-[[Taxonomy Project Newsletter 250327](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Taxonomy-Project-Newsletter-250327)]
+- [Taxonomy Project Newsletter 250131](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Taxonomy-Project-Newsletter-250131)
+- [Taxonomy Project Newsletter 250327](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Taxonomy-Project-Newsletter-250327)
 
 # Contact
 
