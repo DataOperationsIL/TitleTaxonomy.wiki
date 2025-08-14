@@ -2,7 +2,7 @@
 
 To visualize the taxonomy through Google spreadsheet: click on the [Job Title Taxonomy Versioned spreadsheet](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=448511163#gid=448511163) link, then go to the read-only `master v1` tab.
 
-# The Canonical Title: the taxonomy's main entity
+# Canonical Title: the taxonomy's main entity
 The `canonical_title` field includes a formal (canonical) representation for all the job titles in the taxonomy.
 1. Create a `Filtered View` by selecting in menu `Data` > `Create filter view`
 2. Apply a filter on `canonical_title` > `Filter by condition` >   `Text contains 'eval'`
@@ -27,10 +27,13 @@ The `canonical_title` field includes a formal (canonical) representation for all
 
 <img width="848" height="486" alt="Screenshot 2025-08-14 114932" src="https://github.com/user-attachments/assets/ab9b5090-6e55-459b-9885-8666c4ae8392" />
 
-#Browsing the taxonomy
-You can use the filters in the spreadsheet in a similar fashion, on any field of interest. You can find out more about attribute and classification fields, and how they relate to canonical titles or to aliases in the [taxonomy schema definition](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema).
+# Browsing the entire taxonomy
+You can use the filters in the spreadsheet in a similar fashion, on any field of interest. 
 
 For instance, if you wish to see only "Data Labeling" roles, filter `function` > select `Data Labeling` > press `OK`
+
+Find out more about attribute and classification fields, their definitions, and how they relate to canonical titles or to aliases in the [taxonomy schema definition](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema).
+
 
 
 
