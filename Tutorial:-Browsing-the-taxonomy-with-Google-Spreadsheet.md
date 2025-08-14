@@ -5,23 +5,24 @@ To visualize the taxonomy through Google spreadsheet: click on the [Job Title Ta
 # What is a Canonical Title?
 `canonical_title` is the taxonomy's main entity. 
 This field includes the formal (canonical) representations of all job titles in the taxonomy.
-1. Apply a filter on `canonical_title` > `Filter by condition` >   `Text contains 'eval'`
-2. In the filtered fields, there are 5 canonical titles that include substring `eval`: 
+1. Create a Filtered View by selecting menu `Data` > `Create filter view`
+2. Apply a filter on `canonical_title` > `Filter by condition` >   `Text contains 'eval'`
+3. In the filtered fields, there are 5 canonical titles that include substring `eval`: 
 - "**Content / Search Evaluator**"
 - "**Content Evaluation Team Lead**"
 - "**Content Evaluator / Data Analyst**" 
 - "**Data Evaluator**"
 - "**Search Evaluation Lead**"
 <img width="1307" height="309" alt="Screenshot 2025-08-13 163952" src="https://github.com/user-attachments/assets/a4fd7e78-ce04-415f-b578-210821fd2416" />
-3. Note some canonical titles, like "Data Evaluator", appear more than once. This occurs because the data is denormalized: there is a row for each existing relation. In this case, "Data Evaluator" maps to more than one alias (see below).
+4. Note some canonical titles, like "Data Evaluator", appear more than once. This occurs because the data is denormalized: there is a row for each existing relation. In this case, "Data Evaluator" maps to more than one alias (see below).
 
 # What is an Alias?
-4. In the filtered fields above, "Data Evaluator" occurs twice in `canonical_title`. Two aliases (or possible textual representations) map to it and are its exact synonyms: 
+5. In the filtered fields above, "Data Evaluator" occurs twice in `canonical_title`. Two aliases (or possible textual representations) map to it and are its exact synonyms: 
 - "**Data Evaluator**"
 - "**Data Assessor**"
 
 # What is a Parent Title? 
-5. "**Data Evaluator**" appears also several times in the `parent_title` field. It is parent to 2 other canonical titles in a one-to-many, parent-to-children canonical titles relationship:
+6. "**Data Evaluator**" appears also several times in the `parent_title` field. It is parent to 2 other canonical titles in a one-to-many, parent-to-children canonical titles relationship:
 - "**Content / Search Evaluator**"
 - "**Content Evaluator / Data Analyst**"
 
