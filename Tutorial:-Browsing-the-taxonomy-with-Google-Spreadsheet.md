@@ -22,16 +22,14 @@ This field includes the formal (canonical) representations of all job titles in 
 - "**Data Assessor**"
 
 # What is a Parent Title? 
-6. "**Data Evaluator**" appears also several times in the `parent_title` field. It is parent to 2 other canonical titles in a one-to-many, parent-to-children relationship between canonical titles:
+6. "**Data Evaluator**" appears also several times in the `parent_title` field. It is defined as parent to 2 other canonical titles in a one-to-many, parent-to-children relationship between canonical titles:
 - "**Content / Search Evaluator**"
 - "**Content Evaluator / Data Analyst**"
 
 <img width="848" height="486" alt="Screenshot 2025-08-14 114932" src="https://github.com/user-attachments/assets/ab9b5090-6e55-459b-9885-8666c4ae8392" />
 
-# Entity attributes and classification labels
-
 #Browsing the taxonomy
-You can use the filters in the spreadsheet in a similar fashion, on any field of interest. 
+You can use the filters in the spreadsheet in a similar fashion, on any field of interest. You can find out more about attribute and classification fields, and how they relate to canonical titles or to aliases in the [taxonomy schema definition](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema).
 
 For instance, if you wish to see only "Data Labeling" roles, filter `function` > select `Data Labeling` > press `OK`
 
