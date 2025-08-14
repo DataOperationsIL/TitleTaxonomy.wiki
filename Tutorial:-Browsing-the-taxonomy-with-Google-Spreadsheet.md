@@ -13,15 +13,15 @@ This field includes the formal (canonical) representations of all job titles in 
 - "**Data Evaluator**"
 - "**Search Evaluation Lead**"
 <img width="1307" height="309" alt="Screenshot 2025-08-13 163952" src="https://github.com/user-attachments/assets/a4fd7e78-ce04-415f-b578-210821fd2416" />
-3. Note some canonical titles, like "Data Evaluator" appear more than once. This occurs because the data is denormalized: there is a row for each existing relation. In this case, "Data Evaluator" maps to more than one alias (see below).
+3. Note some canonical titles, like "Data Evaluator", appear more than once. This occurs because the data is denormalized: there is a row for each existing relation. In this case, "Data Evaluator" maps to more than one alias (see below).
 
 # What is an Alias?
-3. In the filtered fields above, "Data Evaluator" occurs twice in `canonical_title`. This is two aliases (or possible textual representations) map to it and are its exact synonyms: 
+4. In the filtered fields above, "Data Evaluator" occurs twice in `canonical_title`. This is two aliases (or possible textual representations) map to it and are its exact synonyms: 
 - "**Data Evaluator**"
 - "**Data Assessor**"
 
 # What is a Parent Title? 
-4. "**Data Evaluator**" appears also several times in the `parent_title` field. It is parent to 2 other canonical titles in a one-to-many parent-to-children canonical titles relationship:
+5. "**Data Evaluator**" appears also several times in the `parent_title` field. It is parent to 2 other canonical titles in a one-to-many parent-to-children canonical titles relationship:
 - "**Content / Search Evaluator**"
 - "**Content Evaluator / Data Analyst**"
 
