@@ -1,4 +1,5 @@
 # Directory overview
+Root path: [https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/]<version_number>
 - data/
   - **master.csv** : the full taxonomy (denormalized)
   - **company.csv**: companies that have a data operations department
@@ -70,6 +71,19 @@
     - **Type**: attribute of alias
     - **Format**: string (nullable)
     - **Description**: Free text comment for internal purpose.
+### Master Relations
+- **child_to**:
+    - direction: canonical_title → parent_title
+    - many-to-one
+- **canonical_to:**
+    - direction: canonical title → alias
+    - one-to-many
+### Master Classification schemes
+
+- [**function**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#i-job-function)
+- [**function-ISO-8K-150**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#ii-job-function-iso-8k-150)
+
+
 ## company.csv
 - **company**:
     - **Type**: entity
