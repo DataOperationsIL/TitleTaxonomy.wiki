@@ -14,7 +14,7 @@ To visualize the taxonomy through Google spreadsheet: click on the [Job Title Ta
 <img width="1307" height="309" alt="Screenshot 2025-08-13 163952" src="https://github.com/user-attachments/assets/a4fd7e78-ce04-415f-b578-210821fd2416" />
 
 # What is an Alias?
-3. In the filtered fields above, "Data Evaluator" occurs twice in `canonical_title`. This is because it has two aliases (or possible textual representations). These are exact synonym titles: 
+3. In the filtered fields above, "Data Evaluator" occurs twice in `canonical_title`. This is two aliases (or possible textual representations) map to it and are its exact synonyms: 
 - "**Data Evaluator**"
 - "**Data Assessor**"
 
