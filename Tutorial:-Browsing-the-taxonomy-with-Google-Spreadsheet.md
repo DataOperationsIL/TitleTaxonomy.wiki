@@ -26,6 +26,8 @@ This field includes the formal (canonical) representations of all job titles in 
 - "**Content / Search Evaluator**"
 - "**Content Evaluator / Data Analyst**"
 
+<img width="848" height="486" alt="Screenshot 2025-08-14 114932" src="https://github.com/user-attachments/assets/ab9b5090-6e55-459b-9885-8666c4ae8392" />
+
 # Entity attributes and classification labels
 
 #Browsing the taxonomy
