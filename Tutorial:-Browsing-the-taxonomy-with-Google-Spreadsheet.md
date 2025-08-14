@@ -27,6 +27,11 @@ This field includes the formal (canonical) representations of all job titles in 
 
 # Entity attributes and classification labels
 
+#Browsing the taxonomy
+You can use the filters in the spreadsheet in a similar fashion, on any field of interest. 
+
+For instance, if you wish to see only "Data Labeling" roles, filter `function` > select `Data Labeling` > press `OK`
+
 
 
 
