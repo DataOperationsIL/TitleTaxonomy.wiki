@@ -2,9 +2,8 @@
 
 To visualize the taxonomy through Google spreadsheet: click on the [Job Title Taxonomy Versioned spreadsheet](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=448511163#gid=448511163) link, then go to the read-only `master v1` tab.
 
-# What is a Canonical Title?
-`canonical_title` is the taxonomy's main entity. 
-This field includes the formal (canonical) representations of all job titles in the taxonomy.
+# The Canonical Title -- the taxonomy's main entity
+The `canonical_title` field includes a formal (canonical) representation for all the job titles in the taxonomy.
 1. Create a `Filtered View` by selecting in menu `Data` > `Create filter view`
 2. Apply a filter on `canonical_title` > `Filter by condition` >   `Text contains 'eval'`
 3. 5 canonical titles that include substring `eval` are filtered: 
@@ -16,8 +15,8 @@ This field includes the formal (canonical) representations of all job titles in 
 <img width="1307" height="309" alt="Screenshot 2025-08-13 163952" src="https://github.com/user-attachments/assets/a4fd7e78-ce04-415f-b578-210821fd2416" />
 4. Note some canonical titles, like "Data Evaluator", appear more than once. This occurs because the data is denormalized: there is a row for each existing relation. In this case, "Data Evaluator" maps to more than one aliases (see section on aliases below).
 
-# What is an Alias?
-5. In the filtered fields above, "Data Evaluator" occurs twice as a `canonical_title`. Two aliases (or possible textual representations) map to it and are its exact synonyms: 
+# Aliases -- a title's exact synonyms
+5. In the filtered fields above, "Data Evaluator" occurs twice as a `canonical_title`. Two aliases (or possible textual representations) map to it:
 - "**Data Evaluator**"
 - "**Data Assessor**"
 
