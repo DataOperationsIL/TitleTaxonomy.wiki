@@ -13,10 +13,10 @@ The `canonical_title` field includes a formal (canonical) representation for all
 - "**Data Evaluator**"
 - "**Search Evaluation Lead**"
 <img width="1307" height="309" alt="Screenshot 2025-08-13 163952" src="https://github.com/user-attachments/assets/a4fd7e78-ce04-415f-b578-210821fd2416" />
-4. Note the "Data Evaluator" canonical title appears more than once. This occurs because the data is denormalized: there is a row for each existing relation. Here, "Data Evaluator" maps to more than one aliases (see section on aliases below).
+4. Note the "**Data Evaluator**" canonical title appears more than once. This occurs because the data is denormalized: there is a row for each existing relation. Here, "**Data Evaluator**" maps to more than one aliases (see section on aliases below).
 
 # Aliases: a title's exact synonyms
-5. In the filtered fields above, "Data Evaluator" occurs twice as a `canonical_title`. Two aliases (or possible textual representations) map to it:
+5. In the filtered fields above, "**Data Evaluator**" occurs twice as a `canonical_title`. Two aliases (or possible textual representations) map to it:
 - "**Data Evaluator**"
 - "**Data Assessor**"
 
@@ -29,7 +29,7 @@ The `canonical_title` field includes a formal (canonical) representation for all
 # Browsing the entire taxonomy
 You can use filters on all columns in the spreadsheet in a similar fashion. 
 
-For instance, if you wish to see only "Data Labeling" roles, filter `function` > select `Data Labeling` > press `OK`
+For instance, if you wish to see only "**Data Labeling**" related roles, filter `function` > select `Data Labeling` > press `OK`
 <img width="1401" height="638" alt="Screenshot 2025-08-19 105545" src="https://github.com/user-attachments/assets/5f96126d-6a93-4020-958c-c0766bc4c3a0" />
 
 Find out more about attribute and classification fields, their definitions, and how they relate to canonical titles or to aliases in the [taxonomy schema definition](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema).
