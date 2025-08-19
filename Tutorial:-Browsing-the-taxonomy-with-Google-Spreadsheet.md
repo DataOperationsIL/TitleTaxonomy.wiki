@@ -6,8 +6,9 @@ To visualize and browse the taxonomy through Google spreadsheet:
 3. Create a `Filtered View` by selecting in menu `Data` > `Create filter view`
 
 # Canonical Title: the taxonomy's main entity
-The `canonical_title` field includes a formal (canonical) representation for all the job titles in the taxonomy.
-4. 5 canonical titles that include substring `eval` are filtered: 
+The `canonical_title` field includes a formal (canonical) representation for a job title in the taxonomy.
+
+4. Apply filter on `canonical_title` > `Filter by condition` > `Text contains` > type `eval`. This outputs 5 canonical titles: 
 - "**Content / Search Evaluator**"
 - "**Content Evaluation Team Lead**"
 - "**Content Evaluator / Data Analyst**" 
