@@ -22,7 +22,7 @@ The `canonical_title` field includes a formal (canonical) representation for all
 - "**Data Assessor**"
 
 # What is a Parent Title? 
-7. "**Data Evaluator**" appears also several times in the `parent_title` field. It is defined as parent to 2 other canonical titles in a one-to-many, parent-to-children relationship between canonical titles:
+7. "**Data Evaluator**" canonical title appears several times in the `parent_title` field: it is parent to 2 other canonical titles in a one-to-many, parent-to-children relationship between canonical titles:
 - "**Content / Search Evaluator**"
 - "**Content Evaluator / Data Analyst**"
 <img width="1150" height="471" alt="Screenshot 2025-08-19 103156" src="https://github.com/user-attachments/assets/62dc34a7-61d3-46ba-8865-177dbfde4199" />
