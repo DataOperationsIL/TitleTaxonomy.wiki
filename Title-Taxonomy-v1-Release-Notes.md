@@ -1,7 +1,11 @@
-# Data Access
+# Data Access and Schema
 **1. Through git**: [https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1](https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1)
 
 **2. Through Google Spreadsheet**: [Data Operations Job Titles Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)
+
+**3. Schemes:**
+* [[V1 taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
+* [[V1 classification schemes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
 
 # Content
 ## Summary
@@ -18,9 +22,7 @@
 - Labelled dataset:
     - 27 listings labelled with v1 canonical titles
     - Taxonomy coverage estimate (based on this small dataset): 92%
-## Schema and testing
-* [[V1 taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
-* [[V1 classification schemes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
+## Testing
 * [[V1 quality evaluation](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-quality-evaluation)]
 * [[V1 data integrity checks](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-data-integrity-validation-checklist)]
 
