@@ -24,8 +24,7 @@ The `canonical_title` field includes a formal (canonical) representation for all
 6. "**Data Evaluator**" appears also several times in the `parent_title` field. It is defined as parent to 2 other canonical titles in a one-to-many, parent-to-children relationship between canonical titles:
 - "**Content / Search Evaluator**"
 - "**Content Evaluator / Data Analyst**"
-
-<img width="848" height="486" alt="Screenshot 2025-08-14 114932" src="https://github.com/user-attachments/assets/ab9b5090-6e55-459b-9885-8666c4ae8392" />
+<img width="1351" height="771" alt="Screenshot 2025-08-19 103156" src="https://github.com/user-attachments/assets/62dc34a7-61d3-46ba-8865-177dbfde4199" />
 
 # Browsing the entire taxonomy
 You can use the filters in the spreadsheet in a similar fashion, on any field of interest. 
