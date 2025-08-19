@@ -4,7 +4,7 @@
 **2. Through Google Spreadsheet**: [Data Operations Job Titles Taxonomy Versioned](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?usp=sharing)
 
 **3. Schemes:**
-* [[V1 taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-taxonomy-schema)]
+* [[V1 directory structure and taxonomy schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-directory-structure-and-taxonomy-schema)]
 * [[V1 classification schemes](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes)]
 
 # Content
