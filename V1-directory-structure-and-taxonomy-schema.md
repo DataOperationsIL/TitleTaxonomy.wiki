@@ -1,6 +1,19 @@
-*** See the [JSON-based schema structure](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/schema/taxonomy-schema.json) ***
+*** See also the [JSON-based schema structure](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/schema/taxonomy-schema.json) ***
 
-## Master CSV Fields
+# Directory structure:
+> - data/
+>   - [**master.csv**](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/data/master.csv) : the full taxonomy (denormalized)
+>   - [**company.csv**](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/data/company.csv): companies that have a data operations department
+>   - [**dictionary.csv**](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/data/dictionary.csv) : unique values for taxonomy data validation
+> - gold/
+>   - [**labelled-job-descriptions.csv**](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/gold/labelled-job-descriptions.csv) : a labelled sample of job descriptions for coverage evaluation
+> - schema/
+>   - [**taxonomy-schema.json**](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/schema/taxonomy-schema.json) : JSON-based taxonomy schema
+> - [**manifest.json**](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/manifest.json) : version metadata
+> - [**release-notes-md**](https://github.com/DataOperationsIL/TitleTaxonomy/blob/feat/initial-schema-setup/v1/release-notes.md) : version release notes
+
+# Master CSV 
+## Master fields
 
 - **alias**:
     - **Type**: entity (leaf node)
@@ -61,7 +74,7 @@
     - **Format**: string (nullable)
     - **Description**: Free text comment for internal purpose.
 
-## Master Relations
+## Master relations
 
 - **parent_to**:
     - direction:  parent_title → canonical_title
@@ -72,12 +85,12 @@
 
 <img width="1150" height="471" alt="Screenshot 2025-08-19 103156" src="https://github.com/user-attachments/assets/62dc34a7-61d3-46ba-8865-177dbfde4199" />
 
-## Master Classification schemes
+## Master classification schemes
 
 - [**function**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#i-job-function)
 - [**function-ISO-8K-150**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-job-function-classification-schemes#ii-job-function-iso-8k-150)
 
-## Company CSV Fields
+# Company CSV fields
 
 - company:
     - **Type**: entity
