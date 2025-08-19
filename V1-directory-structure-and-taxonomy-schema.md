@@ -121,3 +121,13 @@
     - **Format**: boolean (non-nullable)
     - **Values**: [”yes”, “no”]
     - **Description**: Whether this company is currently in active use.
+
+# Dictionary CSV fields
+- **alias**:
+    - **Format**: string
+    - **Description**: a list of all available unique aliases in the current version.
+- **canonical_title**:
+    - **Format**: string
+    - **Description**: a list of all available unique canonical job titles in the current version.
+- **parent_title**:[**DEPRECATED**]
+- **function**:[**DEPRECATED**]
