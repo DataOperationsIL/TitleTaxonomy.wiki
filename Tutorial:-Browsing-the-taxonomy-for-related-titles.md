@@ -10,3 +10,4 @@ There are various ways to find titles related to '**Data Operations Manager**' i
 ## Using Parent-Child title relations
 '**Data Operations Manager**' is a parent canonical title (see an explanation on how this hierachy works here). All of its children (and children's children) are therefore defined as related titles to this role:
  
+<img width="1200" height="500" alt="Screenshot 2025-08-19 123255" src="https://github.com/user-attachments/assets/d265a596-7dc7-42fa-8aec-13ade93baccb" />
