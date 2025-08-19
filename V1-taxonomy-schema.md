@@ -63,12 +63,14 @@
 
 ## Master Relations
 
-- **child_to**:
-    - direction: canonical_title → parent_title
-    - many-to-one
+- **parent_to**:
+    - direction:  parent_title → canonical_title
+    - one-to-many
 - **canonical_to:**
     - direction: canonical title → alias
     - one-to-many
+
+<img width="1150" height="471" alt="Screenshot 2025-08-19 103156" src="https://github.com/user-attachments/assets/62dc34a7-61d3-46ba-8865-177dbfde4199" />
 
 ## Master Classification schemes
 
