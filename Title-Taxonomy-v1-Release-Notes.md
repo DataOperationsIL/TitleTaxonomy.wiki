@@ -27,7 +27,7 @@
 * [[V1 data integrity checks](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/V1-data-integrity-validation-checklist)]
 
 # Suggested Usages
-1. [**Title search expansion**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-for-related-titles)
+1. [**Title search expansion**](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-for-related-titles-for-job-search-expansion)
 Filter on the parent title to help extend a title search for job or candidate hunting, by identifying similar child titles related to this parent.
 
 2. **Jobs data retrieval and labeling**
