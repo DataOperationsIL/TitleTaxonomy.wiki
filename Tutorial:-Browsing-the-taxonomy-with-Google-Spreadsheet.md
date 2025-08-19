@@ -1,6 +1,6 @@
 # Access
 
-To visualize the taxonomy through Google spreadsheet:
+To visualize and browse the taxonomy through Google spreadsheet:
 1. click on the [Job Title Taxonomy Versioned spreadsheet](https://docs.google.com/spreadsheets/d/1mUNWUzPhC54qTaApOafmnNWCV3Ocg0ldFmVxj-ge-eU/edit?gid=448511163#gid=448511163) link
 2. go to the read-only `master v1` tab.
 3. Create a `Filtered View` by selecting in menu `Data` > `Create filter view`
