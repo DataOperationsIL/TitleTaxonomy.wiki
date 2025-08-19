@@ -1,5 +1,5 @@
 # Directory overview
-Root path: (https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/)<version_number>
+Root path: [https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/](https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/)<version_number>
 - data/
   - **master.csv** : the full taxonomy (denormalized)
   - **company.csv**: companies that have a data operations department
