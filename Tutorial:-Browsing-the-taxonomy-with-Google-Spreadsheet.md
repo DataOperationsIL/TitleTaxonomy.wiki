@@ -15,7 +15,7 @@ The `canonical_title` field includes a formal (canonical) representation for a j
 - "**Data Evaluator**"
 - "**Search Evaluation Lead**"
 <img width="1300" height="259" alt="Screenshot 2025-08-13 163952" src="https://github.com/user-attachments/assets/a4fd7e78-ce04-415f-b578-210821fd2416" />
-5. Note the "**Data Evaluator**" canonical title appears more than once. This occurs because the data is denormalized: there is a row for each existing relation. Here, "**Data Evaluator**" maps to more than one aliases (see section on aliases below).
+5. Note the "Data Evaluator" canonical title appears more than once. This occurs because the data is denormalized: there is a row for each existing relation. Here, "Data Evaluator" maps to more than one aliases (see section on aliases below).
 
 # Aliases: a title's exact synonyms
 6. In the filtered fields above, "**Data Evaluator**" occurs twice as a `canonical_title`. Two aliases (or possible textual representations) map to it:
