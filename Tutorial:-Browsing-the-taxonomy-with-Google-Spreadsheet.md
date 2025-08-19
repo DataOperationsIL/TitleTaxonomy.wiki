@@ -29,7 +29,7 @@ The `canonical_title` field includes a formal (canonical) representation for all
 # Browsing the entire taxonomy
 You can use filters on all columns in the spreadsheet in a similar fashion. 
 
-For instance, if you wish to see only "**Data Labeling**" related roles, filter `function` > select `Data Labeling` > press `OK`
+For instance, if you wish to see only "**Data Labeling**" related roles, filter `function` > select `Data Labeling` > click `OK`
 <img width="1150" height="400" alt="Screenshot 2025-08-19 105545" src="https://github.com/user-attachments/assets/5f96126d-6a93-4020-958c-c0766bc4c3a0" />
 
 Find out more about attribute and classification fields, their definitions, and how they relate to canonical titles or to aliases in the [taxonomy schema definition](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema).
