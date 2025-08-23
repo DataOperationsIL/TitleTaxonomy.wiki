@@ -23,7 +23,7 @@ There are various ways to find titles related to '**Data Operations Manager**' i
 3. Those children canonical titles' children can in turn provide additional useful titles, e.g. filter `'parent_title` > `Text is exactly` and type `AI Operations Manager`:
 <img width="1200" height="160" alt="Screenshot 2025-08-19 123811" src="https://github.com/user-attachments/assets/d1294a62-a80a-430d-a860-4fa73e9a52fe" />
 
-## Using function-ISO-8k-150 schema
+## Using the function classification system
 
-4. Apply filter on `parent_title` > select `clear` and choose `Data Operations Manager` > press `OK`. 
-5. 
+4. Apply filter on `function` > select `clear` and choose `Data Operations Management` > press `OK`. 
+<img width="1690" height="649" alt="Screenshot 2025-08-23 143710" src="https://github.com/user-attachments/assets/9b89a518-06c0-4517-8125-749e2996d603" />
