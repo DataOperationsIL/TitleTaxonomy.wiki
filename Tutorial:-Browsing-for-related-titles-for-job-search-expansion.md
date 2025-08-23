@@ -18,7 +18,7 @@ There are various ways to find titles related to '**Data Operations Manager**' i
  
 <img width="1200" height="500" alt="Screenshot 2025-08-19 123255" src="https://github.com/user-attachments/assets/d265a596-7dc7-42fa-8aec-13ade93baccb" />
 
-Those children titles' children can also provide additional useful titles, e.g. filter 'parent_title' > 'Text is exactly' '**AI Operations Manager**':
+3. Those children titles' children can in turn provide additional useful titles, e.g. filter 'parent_title' > 'Text is exactly' '**AI Operations Manager**':
 <img width="1200" height="160" alt="Screenshot 2025-08-19 123811" src="https://github.com/user-attachments/assets/d1294a62-a80a-430d-a860-4fa73e9a52fe" />
 
 Note that aliases for children titles can also provide useful titles and keywords for search expansion.
