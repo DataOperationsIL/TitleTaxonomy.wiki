@@ -20,7 +20,7 @@ There are various ways to find titles related to the field of '**Data Operations
 
 > Aliases for children titles are also useful titles and keywords for search expansion; for example 'data excellence manager' is a synonym of 'Data Quality Manager'.
 
-3. Those children canonical titles' children can in turn provide additional useful titles, e.g. filter `'parent_title` > `Text is exactly` and type `AI Operations Manager`:
+3. Children canonical titles' children can in turn provide additional useful titles, e.g. filter `'parent_title` > `Text is exactly` and type `AI Operations Manager`:
 <img width="1200" height="160" alt="Screenshot 2025-08-19 123811" src="https://github.com/user-attachments/assets/d1294a62-a80a-430d-a860-4fa73e9a52fe" />
 
 ## Using the function classification system
