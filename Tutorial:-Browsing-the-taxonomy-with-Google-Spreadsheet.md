@@ -6,7 +6,7 @@ To visualize and browse the taxonomy through Google spreadsheet:
 3. Create a `Filtered View` by selecting in menu `Data` > `Create filter view`
 
 # Canonical Title: the taxonomy's main entity
-The `canonical_title` [field](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema#pcanonical_title) includes a formal (canonical) representation for a job title in the taxonomy.
+The `canonical_title` [field](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema#canonical_title) includes a formal (canonical) representation for a job title in the taxonomy.
 
 4. Apply filter on `canonical_title` > `Filter by condition` > `Text contains` > type `eval`. 
 
