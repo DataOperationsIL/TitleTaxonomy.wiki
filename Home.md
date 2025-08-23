@@ -14,6 +14,7 @@ Whether you're leading annotation teams, buried in data quality metrics, or mana
 # Getting started
 - [Directory Structure and Taxonomy Schema](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Getting-started:-Directory-Structure-and-Taxonomy-Schema)
 - [Tutorial: Browsing the taxonomy with Google Spreadsheet](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-the-taxonomy-with-Google-Spreadsheet)
+- [Tutorial: Browsing for related titles for job search expansion](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-for-related-titles-for-job-search-expansion)
 - Tutorial: Querying the taxonomy in GitHub [WIP]
 - [v1 Release Notes and Links](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Title-Taxonomy-v1-Release-Notes)
 
