@@ -14,8 +14,7 @@ There are various ways to find titles related to '**Data Operations Manager**' i
 '**Data Operations Manager**' is a ['**parent_title**'](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-the-taxonomy-with-Google-Spreadsheet#what-is-a-parent-title). 
 
 1. Apply filter on `parent_title` > select `clear` and choose `Data Operations Manager` > press `OK`. 
-This outputs 5 canonical titles:
-2. Resulting filtered titles in the `canonical_title` field (in the green box) are children of `Data Operations Manager` -- these are all related titles to this role that can be used for search expansion:
+2. The 17 filtered out titles in the `canonical_title` field (in the green box) are children of `Data Operations Manager` -- these titles are all related to this role and can be used for search expansion:
  
 <img width="1200" height="500" alt="Screenshot 2025-08-19 123255" src="https://github.com/user-attachments/assets/d265a596-7dc7-42fa-8aec-13ade93baccb" />
 
