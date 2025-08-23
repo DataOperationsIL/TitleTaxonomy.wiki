@@ -8,7 +8,7 @@ To visualize and browse the taxonomy through Google spreadsheet:
 3. Create a `Filtered View` by selecting in menu `Data` > `Create filter view`
 
 # Use case: expanding 'Data Operations Manager' job search
-There are various ways to find titles related to '**Data Operations Manager**' in the taxonomy:
+There are various ways to find titles related to '**Data Operations Management**' in general, and the '**Data Operations Manager**' role in particular, in the taxonomy:
 
 ## Using Parent-Child title relations
 '**Data Operations Manager**' is a ['**parent_title**'](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-the-taxonomy-with-Google-Spreadsheet#what-is-a-parent-title). 
