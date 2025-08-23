@@ -14,11 +14,11 @@ There are various ways to find titles related to '**Data Operations Manager**' i
 '**Data Operations Manager**' is a ['**parent_title**'](https://github.com/DataOperationsIL/TitleTaxonomy/wiki/Tutorial:-Browsing-the-taxonomy-with-Google-Spreadsheet#what-is-a-parent-title). 
 
 1. Apply filter on `parent_title` > select `clear` and choose `Data Operations Manager` > press `OK`. 
-2. The 17 filtered out titles in the `canonical_title` field (in the green box) are children of `Data Operations Manager` -- these titles are all related to this role and can be used for search expansion:
+2. The 17 filtered out canonical titles in the green box are children of `Data Operations Manager` -- they relate to this role and can be used for search expansion:
  
 <img width="1200" height="500" alt="Screenshot 2025-08-19 123255" src="https://github.com/user-attachments/assets/d265a596-7dc7-42fa-8aec-13ade93baccb" />
 
-3. Those children titles' children can in turn provide additional useful titles, e.g. filter 'parent_title' > 'Text is exactly' '**AI Operations Manager**':
-<img width="1200" height="160" alt="Screenshot 2025-08-19 123811" src="https://github.com/user-attachments/assets/d1294a62-a80a-430d-a860-4fa73e9a52fe" />
+> Aliases for children titles are also useful titles and keywords for search expansion; for example 'data excellence manager' is a synonym of 'Data Quality Manager'.
 
-Note that aliases for children titles can also provide useful titles and keywords for search expansion.
+3. Those children canonical titles' children can in turn provide additional useful titles, e.g. filter `'parent_title` > `Text is exactly` and type `AI Operations Manager`:
+<img width="1200" height="160" alt="Screenshot 2025-08-19 123811" src="https://github.com/user-attachments/assets/d1294a62-a80a-430d-a860-4fa73e9a52fe" />
