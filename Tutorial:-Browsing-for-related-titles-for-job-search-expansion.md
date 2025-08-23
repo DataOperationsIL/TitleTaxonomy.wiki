@@ -26,4 +26,4 @@ There are various ways to find titles related to the field of '**Data Operations
 ## Using the function classification system
 
 4. Apply filter on `function` > select `clear` and choose `Data Operations Management` > press `OK`. 
-<img width="1690" height="649" alt="Screenshot 2025-08-23 143710" src="https://github.com/user-attachments/assets/9b89a518-06c0-4517-8125-749e2996d603" />
+<img width="1690" height="549" alt="Screenshot 2025-08-23 143710" src="https://github.com/user-attachments/assets/9b89a518-06c0-4517-8125-749e2996d603" />
