@@ -20,7 +20,7 @@ Root path: [https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-
 ### **canonical_title**:
     - **Type**: entity (node)
     - **Format**: string (non-nullable)
-    - **Description**: the canonical representation of a job title.
+    - **Description**: the "official" or "normalized" version of a job title that serves as the primary reference point in the taxonomy. It consolidates various alternative, alias titles referring to essentially the same role.
 ### **parent_title**:
     - **Type**: entity (node)
     - **Format**: string (nullable)
