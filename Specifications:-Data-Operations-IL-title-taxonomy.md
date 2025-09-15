@@ -26,7 +26,7 @@ The goal of this taxonomy project is to provide access to a structured, centrali
 ### Resources
 
 - Available:
-    - Danielle’s job titles list collected from community members and observed job ads
+    - Danielle’s [job titles list](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0) collected from community members and observed job ads
     - Internet research on Data Operations departments and job ads (in Israel and overseas)
     - https://www.ibm.com/topics/dataops
 - Potential:
