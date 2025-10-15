@@ -1,5 +1,7 @@
 Welcome to our new **Open Source Data Operations Titles Taxonomy** wiki!
 
+*** [v1 is now available](https://github.com/DataOperationsIL/TitleTaxonomy/tree/feat/initial-schema-setup/v1) ***
+
 This project maps out the landscape of Data Operations Job Titles **in Israel**, based on real positions collected by Data Operations IL community members over time.
 
 Whether you're leading annotation teams, buried in data quality metrics, or managing entire data operations, feel free to use, comment on, and help improve this practical mapping of our profession.
